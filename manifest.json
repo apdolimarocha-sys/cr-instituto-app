@@ -1,7 +1,7 @@
 {
   "name": "CR Instituto — App Oficial (CR X-Tudo)",
   "short_name": "CR Instituto",
-  "description": "Leituras diárias, Trilha RCP na Prática (14 etapas AHA 2025 com metrônomo), Biblioteca 01–17 e CR Reinventando.",
+  "description": "Leituras diárias, Trilha RCP na Prática (14 etapas AHA 2025), Simulador Clínico de RCP (Integral) (PCR → RCP → Pós-PCR), Biblioteca 01–17 e CR Reinventando.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,22 +1,23 @@
-CR INSTITUTO — APP OFICIAL (CR X-TUDO) · PACOTE PWA v1.0
-Data: 29/12/2026 | Autor: Aparecido Lima da Rocha
+CR INSTITUTO — APP OFICIAL (CR X-TUDO) · PACOTE PWA v2.1
+====================================================================
+Status: PRÉVIA PARA VALIDAÇÃO DO CIDO (NÃO PUBLICAR SEM AUTORIZAÇÃO)
 
-CONTEÚDO DO PACOTE:
-- index.html (App completo Liquid Gold, 5 abas, imagens oficiais embutidas, Metrônomo RCP + Cronômetro 2 min, 14 etapas / 42 links oficiais, Biblioteca 01–17 e Caderno local)
-- manifest.json (Manifesto PWA para instalação em tela cheia no Android, iPhone e PC)
-- sw.js (Service Worker para instalação e cache de núcleo)
-- icons/icon-192.png, icon-512.png, icon-512-maskable.png, apple-touch-icon.png (Monograma oficial CR dourado sobre #0B1017)
+Endereço oficial de publicação (repositório separado; não sobrescrever o site institucional):
+https://apdolimarocha-sys.github.io/cr-instituto-app/
 
-INSTRUÇÕES PARA PUBLICAÇÃO (SÍRIUS):
-1. Publicar este pacote em um repositório ou subpasta independente no GitHub Pages (ex.: https://apdolimarocha-sys.github.io/cr-instituto-app/), SEM alterar o site institucional v5.0 (https://apdolimarocha-sys.github.io/cr-instituto/), SEM alterar o portal oficial v151 e SEM tocar no backup v4.2.
-2. Conferir HTTP 200 em index.html, manifest.json, sw.js e icons/icon-192.png.
-3. Retornar a URL pública final ao Cido como PUBLICADO — VERIFICADO.
+Conteúdo do pacote:
+- index.html               (App CR X-Tudo v2.1 com Simulador Clínico de RCP Integral)
+- manifest.json            (Manifesto PWA standalone Android/iOS)
+- sw.js                    (Service Worker isolado: prefixo cr-instituto-app-pwa-, cache v2.1)
+- icons/icon-192.png       (Ícone 192x192)
+- icons/icon-512.png       (Ícone 512x512)
+- icons/icon-512-maskable.png (Ícone maskable Android 512x512)
+- icons/apple-touch-icon.png  (Ícone iOS 180x180)
 
-COMO O CIDO INSTALA NO CELULAR / PC:
-- Android (Chrome): abrir a URL pública e tocar no botão verde "Instalar App" no topo (ou menu ⋮ -> "Instalar aplicativo").
-- iPhone (Safari): abrir a URL pública -> botão Compartilhar -> "Adicionar à Tela de Início".
-- Computador (Chrome/Edge): abrir a URL pública e clicar no ícone de instalar na barra de endereço ou no botão "Instalar App".
-
-TRAVAS PRESERVADAS:
-- Sem links/menções às versões em revisão de "A Vida Que Ainda Levo" e "A Identidade Que Me Manteve em Pé".
-- Sem download gratuito de "O Labirinto".
+Novidades e correções consolidadas na v2.1:
+1. Renomeado para Simulador Clínico de RCP (Integral), focado em toque/gestos, rapidez e imersão no Android (voz/texto opcionais e recolhidos).
+2. Monitor compacto fixo no topo com relógio do cenário, cronômetro visível de ciclo 2:00 e controle explícito Iniciar / Pausar (não dispara relógio ao selecionar caso).
+3. Nomes neutros de casos no modo Avaliação e monitor sem diagnóstico textual automático na avaliação (zero gabarito durante a cena; feedback no Debriefing).
+4. Correção da transição de RCE (03:20): após o choque, retomar RCP imediatamente é recompensado sem penalização; RCE só se confirma na reavaliação de pulso após o ciclo.
+5. Separação clínica entre DEA pré-hospitalar (sem IV/IO, fármacos ou energia manual) e Desfibrilador Manual / SAV.
+6. Todas as correções da v1.1 preservadas (metrônomo 110 BPM / 545 ms por batida, cronômetro Date.now() sem deriva, cancelamento de carga pendente, Etapas 07, 12 e 13, SW isolado).
